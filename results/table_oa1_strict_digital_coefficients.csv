@@ -1,0 +1,7 @@
+K,phase,n_used,empirical_scaled_error,theory_or_paper_reference,source
+95.0,even,500,-0.34253145563799825,-0.3409542827663519,theory
+95.0,odd (GCRR_GC),495,0.04678050995465921,0.047,paper_reference
+95.0,odd (JOSHI),495,0.061266607570840126,0.061,paper_reference
+105.0,even,500,-0.3781022813349735,-0.3792118071726874,theory
+105.0,odd (GCRR_GC),495,-0.01801540298292964,-0.018,paper_reference
+105.0,odd (JOSHI),495,-0.01941841736344152,-0.019,paper_reference
